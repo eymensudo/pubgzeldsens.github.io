@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PUBG Config</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#0f172a,#2b1f4a,#1a1f3c);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+}
+
+.container{
+    width:100%;
+    max-width:420px;
+    background:rgba(255,255,255,0.06);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+    padding:22px;
+    box-shadow:0 0 40px rgba(120,100,255,0.3);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:18px;
+}
+
+.block{
+    margin-bottom:14px;
+}
+
+.header{
+    padding:14px;
+    border-radius:12px;
+    background:linear-gradient(135deg,#6a5cff,#8f7bff);
+    font-weight:bold;
+    text-align:center;
+    cursor:pointer;
+}
+
+.content{
+    display:none;
+    margin-top:8px;
+    padding:14px;
+    border-radius:12px;
+    background:rgba(0,0,0,0.35);
+    font-size:14px;
+    line-height:1.6;
+    cursor:pointer;
+}
+
+.btn{
+    width:100%;
+    padding:14px;
+    margin-top:10px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#6a5cff,#8f7bff);
+    color:#fff;
+    font-weight:bold;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>PUBG CONFIG</h1>
+
+    <!-- AIM -->
+    <div class="block">
+        <div class="header" onclick="toggle('aim')">AIM</div>
+        <div class="content" id="aim" onclick="go()">
+            ➥ Yalnızca Düşman Anteni<br>
+            ➥ Drone Görünümü %150 Artış<br>
+            ➥ Kolay Gerçek Kafa Vuruşu<br>
+            ➥ Otomatik Anında HS<br>
+            ➥ Vücut Kilidi HS %90<br>
+            ➥ Yüksek Hasar Artışı<br>
+            ➥ En İyi Yakın Dövüş<br>
+            ➥ Scope Bug & Glitch Yok<br>
+            ➥ Kafa Vuruş Oranı %100<br>
+            ➥ Mermi Dağılması Yok<br>
+            ➥ M24 Tek Atış Kill<br>
+            ➥ M416 3 Atış Kill<br>
+            ➥ Lag Fix %100<br>
+            ➥ 60 / 90 / 120 FPS<br>
+            ➥ Tam Optimizasyon<br>
+            ➥ Güvenli – Ban Yok %100 ✓
+        </div>
+    </div>
+
+    <!-- ESP -->
+    <div class="block">
+        <div class="header" onclick="toggle('esp')">ESP</div>
+        <div class="content" id="esp" onclick="go()">
+            ➥ Oyuncu ESP<br>
+            ➥ Araç ESP<br>
+            ➥ Loot ESP
+        </div>
+    </div>
+
+    <!-- EXTRA -->
+    <button class="btn" onclick="go()">Hassasiyet Ayarı</button>
+    <button class="btn" onclick="go()">Telegram</button>
+</div>
+
+<script>
+function go(){
+    window.location.href = "https://t.me/zeldsens";
+}
+
+function toggle(id){
+    const el = document.getElementById(id);
+    el.style.display = el.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
